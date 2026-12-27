@@ -45,6 +45,8 @@ The workflow differs from the template because the TOC lists two clients: the zi
 `MidnightMinimap-<tag>.zip` (no `-forever`), `release.json` lists `forever` 16001 and `bcc` 20505,
 and Wago gets `supported_forever_patches` and `supported_bc_patches`. A failed target is published
 again from Actions > Package check > Run workflow (from `main`: `tag`, `publish`).
+Not v1.1.0 to GitHub: its zip was uploaded by hand without directory entries, so the job reads it
+as another package and stops, changing nothing. That release is complete.
 
 `README.curseforge.md` is the CurseForge (and Wago) description: untracked (`.git/info/exclude`),
 kept out of the zip by `.pkgmeta`, pasted by the owner after a release.
